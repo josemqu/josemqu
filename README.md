@@ -1,4 +1,8 @@
-# <img src="assets/icono-jm.svg" width="40" height="40" align="center" alt="" /> José María Quintana
+<p align="center">
+  <img src="assets/icono-jm.svg" width="120" height="120" alt="Ícono jm de José María Quintana" />
+</p>
+
+# José María Quintana
 ### Solutions Architecture | Full-Stack Development | Process Automation & AI
 
 Buenos Aires, Argentina | [LinkedIn](https://linkedin.com/in/josemqu) | [Portfolio](https://jmquintana.vercel.app/) | mailjmq@gmail.com
