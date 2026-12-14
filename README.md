@@ -1,4 +1,4 @@
-# 🏛️ José María Quintana
+# <img src="assets/icono-jm.svg" width="40" height="40" align="center" alt="" /> José María Quintana
 ### Solutions Architecture | Full-Stack Development | Process Automation & AI
 
 Buenos Aires, Argentina | [LinkedIn](https://linkedin.com/in/josemqu) | [Portfolio](https://jmquintana.vercel.app/) | mailjmq@gmail.com
